@@ -1,5 +1,15 @@
+:root{
+--bg:#0f1724;
+--card:#0b1220cc;
+--glass: rgba(255,255,255,0.06);
+--accent: #7c5cff;
+--accent-2: #00738a;
+--muted: #b8c0d6;
+--text: #e0e6f0;
+}
+
 body {
-  background: #1a1a1a;
+  background: var(--bg);
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   display: flex;
   justify-content: center;
@@ -44,18 +54,18 @@ button {
   border: none;
   padding: 20px;
   font-size: 1.2rem;
-  background: #333;
+  background: var(--card);
   color: #fff;
   cursor: pointer;
-  transition: background 0.2s;
+  transition: background var(--bg) 0.2s;
 }
 
 button:hover {
-  background: #444;
+  background: var(--accent);
 }
 
 .operator {
-  background: #f39c12;
+  background: var(--accent-2);
 }
 
 .operator:hover {
